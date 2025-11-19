@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday, Pio!</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Quicksand', sans-serif;
+        background: #f7f3f8;
+        color: #444;
+    }
+
+    .container {
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+        position: relative;
+    }
+
+    .slides {
+        display: flex;
+        width: 300%;
+        height: 100%;
+        transition: transform 0.6s ease;
+    }
+
+    .slide {
+        width: 100%;
+        padding: 50px 30px;
+        box-sizing: border-box;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    /* Soft aesthetic colors for each slide */
+    .s1 { background: #f9eef7; }
+    .s2 { background: #f2f7ff; }
+    .s3 { background: #f7fff3; }
+
+    h1 {
+        font-family: 'Poppins', sans-serif;
+        font-size: 2.3em;
+        color: #b383c9;
+        margin-bottom: 20px;
+    }
+
+    p {
+        font-size: 1.05em;
+        line-height: 1.6em;
+        max-width: 700px;
+        color: #555;
+    }
+
+    /* Navigation dots */
+    .nav {
+        position: absolute;
+        bottom: 25px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 12px;
+    }
+
+    .dot {
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        background: #d8c8e7;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    input { display: none; }
+
+    #s1:checked ~ .slides { transform: translateX(0%); }
+    #s2:checked ~ .slides { transform: translateX(-33.33%); }
+    #s3:checked ~ .slides { transform: translateX(-66.66%); }
+
+    #s1:checked ~ .nav label[for="s1"],
+    #s2:checked ~ .nav label[for="s2"],
+    #s3:checked ~ .nav label[for="s3"] {
+        background: #b383c9;
+    }
+
+    iframe {
+        border-radius: 14px;
+        margin: 10px 0;
+        width: 300px;
+        height: 80px;
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <!-- Radio buttons for sliding -->
+    <input type="radio" name="slider" id="s1" checked>
+    <input type="radio" name="slider" id="s2">
+    <input type="radio" name="slider" id="s3">
+
+    <div class="slides">
+
+        <!-- Slide 1 -->
+        <div class="slide s1">
+            <h1>Happy Birthdayy, Pio!</h1>
+            <p>
+                Pioooo happy birthdayyy yayyy!! udah tua kah kamuu? wkwkw semoga di umur kamu sekarang bisa jadi pribadi yang lebih baik lagi dan pastinya lebih dewasa.
+                Trus semoga skripsinya lancar yaaa ganteng!
+                Semangat untuk semua hal yang kamu lakuin, Semangatt pokoknyaa!<br><br>
+                Oh yaa, sebenernya bikin kayak gini biar pio seneng aja sih, walaupun hal sepele tapi semoga pio suka yaa!
+                Soalnya pengen ikut jadi salah satu orang yang ngerayain ulang tahunnya pioo hehehe<br><br>
+                Sekali lagi, Happy Birthdayy Pioo!
+            </p>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide s2">
+            <p>
+                Selamat bertambah usia, Pio! Beberapa tahun lalu—di tanggal yang sama, kamu hadir dalam hiruk pikuk dunia.
+                Kurasa semesta ikut berbahagia saat kamu ada. Entah kamu menyadarinya atau tidak, kamu termasuk dalam salah satu manusia beruntung yang sengaja Tuhan ciptakan dengan segala hal baik di dalamnya.<br><br>
+
+                Mungkin aku tak mengenalmu cukup lama, namun aku cukup mengenalmu dengan baik.
+                Beribu doa kurapalkan, termasuk bahagia yang kamu dambakan.<br><br>
+
+                Mungkin dalam hidup dan di beberapa hal merupakan hari yang berat untukmu, namun terima kasih karena berhasil melewatinya.
+                Terima Kasih karena telah menjadi orang yang baik bagi orang lain.
+                Kuharap semesta meniadakan segala sedih, luka, amarah yang pernah terjadi di hidupmu,
+                lalu digantikan dengan bahagia tanpa batas.<br><br>
+
+                <b>- Lionyyy</b>
+            </p>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="slide s3">
+            <p>
+                Piooo, aku punya beberapa lagu buat pio dan ada juga hadiah kecill di inbox ML,
+                semoga kamu suka!<br><br>
+                <b>Once again, Happyy birthdayyyy pioo!</b><br><br>
+                - Lots of love, Liony
+            </p>
+
+            <br>
+
+            <!-- Spotify embeds -->
+            <iframe src="https://open.spotify.com/embed/track/55AEbNnF8LDcy81kWScGmu" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"></iframe>
+            <iframe src="https://open.spotify.com/embed/track/4GfK1qOF3uBWidbPlTCQRL" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"></iframe>
+            <iframe src="https://open.spotify.com/embed/track/0rgEL2cD2T5MDzSDJTQNlw" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture"></iframe>
+        </div>
+    </div>
+
+    <!-- Navigation dots -->
+    <div class="nav">
+        <label for="s1" class="dot"></label>
+        <label for="s2" class="dot"></label>
+        <label for="s3" class="dot"></label>
+    </div>
+</div>
+</body>
+</html>
